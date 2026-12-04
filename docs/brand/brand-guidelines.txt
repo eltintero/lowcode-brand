@@ -32,7 +32,8 @@ Neutrals
 	•	Muted gray: #B5B5B5 (secondary text, metadata)
 	•	Dark gray / Brown: #414141 (body text)
 	•	Near black: #282828 (headings, dark sections)
-	•	Black: #000000
+	•	Black: #060606 (logo lockups and full-bleed dark surfaces)
+	•	Hairline on brand-kit pages: #E7E4DC
 
 Color usage rules:
 	•	Default background is cream (#FAF9F6). Dark sections use near black (#282828).
@@ -170,6 +171,11 @@ copy and messaging
 
 Avoid emojis, slang, or exaggerated claims.
 
+brand tagline
+	•	Short form, for banners, deck footers, signatures and social: "Fast isn't enough. We build forward."
+	•	Long form, for about pages and proposals: "Fast isn't enough. We build forward, think strategically, and run as a product team."
+	•	Keep the wording exactly. Do not shorten it further, reorder the clauses, or change the punctuation.
+
 buttons and CTAs
 	•	Solid purple buttons with white text by default.
 	•	Hover states are subtle.
@@ -206,3 +212,31 @@ CSS VARIABLE REFERENCE (for digital assets)
   --ease-out-quart: cubic-bezier(0.25, 1, 0.5, 1);
   --ease-out-expo: cubic-bezier(0.16, 1, 0.3, 1);
 }
+
+team brand kit, brand.lowc.dev
+The live kit at https://brand.lowc.dev/ holds the current team files. Download from there and use the original file. Do not redraw, screenshot or restretch an asset.
+
+Email signature
+	•	Layout: full name (16px bold, #282828), role (#555555), email link in purple, then the logo image, then "Book a call →".
+	•	Logo image displays at 240 × 75; the source file is 960 × 300. It links to https://www.lowcode.agency.
+	•	"Book a call" links to https://www.lowcode.agency/contact.
+	•	Built with tables and inline styles only, Arial and Helvetica fallback for the text, because Gmail strips stylesheets.
+
+Social banners
+	•	LinkedIn personal profile: 1584 × 396 px PNG, 4:1. Black #060606, thin orbit lines, tagline, logo on the right.
+	•	X profile header: 1500 × 500 px PNG, 3:1, same art direction.
+
+Video-call background
+	•	1920 × 1080 px PNG, 16:9, dark and light versions. Logo sits in the upper right, above the shoulder, and the center stays clear for the face.
+
+Logos
+	•	Primary and secondary lockups in dual, purple and white, with and without the word "agency", plus the slash symbol on its own. All SVG.
+	•	The slash is part of the logo. Do not swap the separator, restyle it, or crop it out.
+
+Profile images
+	•	1200 × 1200 px PNG, slash, stacked and horizontal lockups on white, black and dual backgrounds.
+
+Asset rules
+	•	Purple leads, cream is the default ground, lime appears only on dark.
+	•	Inter is the only typeface, weights 400, 500, 600 and 700.
+	•	One purple element and one lime element per section, at most.
