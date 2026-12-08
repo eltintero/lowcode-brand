@@ -8,7 +8,7 @@ I'm Jesus Vargas, founder and CEO of **LowCode Agency** — a 40-person software
 
 I split my time between **Miami and Cancun**. My team is fully remote — mostly in Latin America, with a few in Europe and 3-4 in Asia.
 
-I'm an entrepreneur first, a builder second, and an educator third. I don't come from a technical background. I discovered no-code tools in 2019 when I found Glide on Product Hunt and built a mini-CRM for my solar panel company in 3 hours. My first paid project was a $1,000 Airbnb management app. Six years later, we've built 350+ apps for clients like Sotheby's, American Express, Coca-Cola, Medtronic, Zapier, and GAF.
+I'm an entrepreneur first, a builder second, and an educator third. I don't come from a technical background. I discovered no-code tools in 2019 when I found Glide on Product Hunt and built a mini-CRM for my solar panel company in 3 hours. My first paid project was a $1,000 Airbnb management app. Six years later, we've built 450+ apps for clients like Sotheby's, American Express, Coca-Cola, Medtronic, Zapier, and GAF.
 
 ## Background
 
@@ -64,9 +64,9 @@ I create content about no-code development, AI, entrepreneurship, and digital tr
 
 ## Key Stats for Reference
 
-- **Founded**: 2020
+- **Founded**: 2019
 - **Team**: 40 professionals
-- **Projects**: 350+ completed
+- **Projects**: 450+ completed
 - **Annual volume**: ~100 projects/year
 - **Revenue**: 7-figure annual (many clients at 6 figures/year)
 - **Active users**: 35,000+ on apps we've built

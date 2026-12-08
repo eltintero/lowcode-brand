@@ -48,7 +48,7 @@ The single source of truth for everything about LowCode Agency — how we sound,
 | **Accent** | Lime (#C5EF48) — sparingly, dark contexts only |
 | **Typography** | Inter (Bold titles, Regular body, Semi Bold buttons) |
 | **Tagline** | "Fast isn't enough. We build forward, think strategically, and run as a product team." |
-| **Key stats** | 40 team / 350+ projects / 7-figure revenue / Sotheby's, AMEX, Coca-Cola, Zapier |
+| **Key stats** | 40 team / 450+ projects / 7-figure revenue / Sotheby's, AMEX, Coca-Cola, Zapier |
 
 ## Setup (Claude Code Plugin)
 

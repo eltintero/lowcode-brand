@@ -17,8 +17,8 @@ These are the projects we lead with. Recognizable brands, strong metrics, clear 
 |---|---|
 | **Platform** | Glide (Enterprise) |
 | **Industry** | Luxury Real Estate |
-| **What we built** | "First Look" — private listing management app for 209 agents across Washington, D.C. Automated data input from Brokerage Engine, SSO via OKTA, approval workflows, role-based access. |
-| **Key metrics** | 75% reduction in listing management time · 30% MoM increase in active users · 209 agents on platform |
+| **What we built** | "First Look" — private listing management app for 500 agents across Washington, D.C. Automated data input from Brokerage Engine, SSO via OKTA, approval workflows, role-based access. |
+| **Key metrics** | 75% reduction in listing management time · 30% MoM increase in active users · 500 agents on platform |
 | **Timeline** | 4 weeks |
 | **Quote** | "Our project manager has been fantastic, driving our project forward at a good pace and with a deep understanding of our business needs." |
 | **Link** | https://www.lowcode.agency/case-studies/sothebys |
@@ -49,7 +49,7 @@ These are the projects we lead with. Recognizable brands, strong metrics, clear 
 |---|---|
 | **Platform** | Bubble |
 | **Industry** | Enterprise / Leadership |
-| **What we built** | Trust assessment platform evolved over 3 phases — MVP → enterprise dashboards for 6 user roles → AI-powered training modules and certification tracking. Supports 1,300+ simultaneous users. |
+| **What we built** | Trust assessment platform evolved over 3 phases — MVP → enterprise dashboards for 6 user roles → AI-powered training modules and certification tracking. Supports 1,450+ simultaneous users. |
 | **Key metrics** | 3,000+ monthly active users · ROI in 6 months · 30% faster development than industry standards · Multiple revenue streams enabled |
 | **Timeline** | 16 weeks |
 | **Quote** | "LowCode Agency has all the answers to what we need. We got to learn what we need and make changes on the go." — Kristen Diviney, CEO |

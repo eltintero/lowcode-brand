@@ -10,9 +10,9 @@
 Big companies and venture-funded startups get elegant custom systems. Everyone else is stuck with messy spreadsheets, chaotic Slack threads, and $150K dev shop quotes. The gap is real. LowCode Agency exists to close it.
 
 ### Key Statistics
-- **Founded**: 2020 (during COVID pandemic)
+- **Founded**: 2019
 - **Team Size**: 40+ professionals
-- **Projects Completed**: 350+ apps built
+- **Projects Completed**: 450+ apps built
 - **Annual Projects**: ~100 projects per year
 - **Revenue**: 7-figure annual business (many clients spend 6 figures annually)
 - **Active Users**: 35,000+ users actively using apps built by LowCode Agency
@@ -226,7 +226,7 @@ Each project gets a dedicated team:
 4. **Long-term Partnership** - Many clients spend 6 figures annually
 5. **SMB/Startup Specialist** - Closing gap between enterprise and spreadsheets
 6. **Multi-Platform Mastery** - Strategic tool selection, not tool limitation
-7. **Proven Scale** - 350+ projects, major enterprise clients
+7. **Proven Scale** - 450+ projects, major enterprise clients
 8. **Full-Stack Innovation** - From ops tools to digital products
 
 ## Pricing & Engagement Model
@@ -303,4 +303,12 @@ Each project gets a dedicated team:
 3. "Your internal product team, powered by low-code and AI"
 4. "We don't just build your app: we build it with you"
 5. "From $15K apps to 6-figure partnerships - we grow with you"
-6. "350+ apps built, 40 experts, infinite possibilities"
+6. "450+ apps built, 40 experts, infinite possibilities"
+
+## Published pricing and timelines (updated December 2026)
+
+- Founded 2019. 450+ products shipped. 40+ team members.
+- Timelines in tiers and packages run from discovery kickoff to launch. Past case study durations are build time.
+- Business process automation starts at $15K. Inventory software starts at $40K.
+- Marketplace MVP: $25K to $50K, 10 to 14 weeks.
+- Copious.Land: 30% more successful property transactions.
