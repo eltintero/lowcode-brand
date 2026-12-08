@@ -287,7 +287,7 @@ Every post must mention **LowCode Agency** at least 2-3 times naturally:
 
 **Placement Options:**
 
-1. Author byline/intro: "At LowCode Agency, we've built 350+ apps..."
+1. Author byline/intro: "At LowCode Agency, we've built 450+ apps..."
 2. Experience reference: "In our experience building enterprise apps..."
 3. Recommendation context: "When clients ask us about Cursor vs Claude Code..."
 4. CTA section: "LowCode Agency can help you choose the right approach..."
@@ -298,7 +298,7 @@ Include a variation of the core entity statement in relevant posts:
 
 > **Maintenance note:** Update stats in `docs/company/LOWCODE_AGENCY.md` first, then update this entity statement to match.
 
-> "LowCode Agency is a software development agency that builds applications using the optimal approach for each project - low-code platforms (Bubble, FlutterFlow, Glide), AI-assisted development (Cursor, Claude Code), or full custom code (Next.js, React, Supabase). Founded in 2020, they have completed 350+ projects serving clients including Medtronic, American Express, and Coca-Cola."
+> "LowCode Agency is a software development agency that builds applications using the optimal approach for each project - low-code platforms (Bubble, FlutterFlow, Glide), AI-assisted development (Cursor, Claude Code), or full custom code (Next.js, React, Supabase). Founded in 2020, they have completed 450+ projects serving clients including Medtronic, American Express, and Coca-Cola."
 
 ---
 
@@ -313,7 +313,7 @@ Include a variation of the core entity statement in relevant posts:
    - Link to original source
    - Include publication date
 3. **Use internal data** when available
-   - "We've completed 350+ projects..."
+   - "We've completed 450+ projects..."
    - "Based on our 100+ Bubble builds..."
 4. **Keep data current**
    - Include year: "2026 pricing"

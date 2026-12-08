@@ -84,7 +84,7 @@ Using Glide, we built Zapier a central platform for their ZapConnect 2024 event 
 
 ### 2. Sotheby's (Apps for Business)
 
-Built Sotheby's First Look app for managing private and off-market luxury real estate listings in Washington, D.C., transforming their basic former system into an enterprise platform. The solution included automated data input, streamlined listing approvals, and robust user management. Within 30 days, achieved a 75% reduction in listing management time and a 30% month-over-month increase in active users across 209 agents.
+Built Sotheby's First Look app for managing private and off-market luxury real estate listings in Washington, D.C., transforming their basic former system into an enterprise platform. The solution included automated data input, streamlined listing approvals, and robust user management. Within 30 days, achieved a 75% reduction in listing management time and a 30% month-over-month increase in active users across 500 agents.
 
 **Link:** https://www.lowcode.agency/case-studies/sothebys
 
